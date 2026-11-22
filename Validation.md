@@ -131,6 +131,15 @@ $input = new Inputs(get: ['n' => '4'], validation: $validator);
 $input->get('n', null, ['even']); // '4' — uses your custom rule
 ```
 
+## Expected output
+
+| Scenario | Result |
+| --- | --- |
+| `get('year', 2015, ['range(1970...2070)'])` with `1999` | `'1999'` |
+| the same call with `3000` | `2015` |
+| `post('password', null, ['required', 'again(password_retype)'])`, retype matches | the password |
+| the same call, retype differs | `null` (the default) |
+
 ## Common mistakes
 
 - **Passing a rule string instead of a list.** The argument is an

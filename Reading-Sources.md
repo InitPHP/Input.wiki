@@ -112,6 +112,15 @@ $input->raw('user.name');          // null — there is no literal 'user.name' k
 $input->raw('user')['name'] ?? null; // 'Jane' — read the array, then index it
 ```
 
+## Expected output
+
+| Call | Result |
+| --- | --- |
+| `get('page', 1)` | `'2'` (string) |
+| `get('sort', 'newest')` | `'newest'` |
+| `raw('inStock')` | `true` (bool) |
+| `decodeJsonBody('42')` | `[]` |
+
 ## Common mistakes
 
 - **Reading `php://input` twice.** The body stream can usually be read only

@@ -62,6 +62,14 @@ $input->hasGet('Token'); // true
 $input->hasGet('token'); // false — different key
 ```
 
+## Expected output
+
+| Call | Result |
+| --- | --- |
+| `hasGet('note')` | `true` |
+| `hasGet('email')` | `false` |
+| `hasRaw('token')` | `true` |
+
 ## Common mistakes
 
 - **Assuming case-insensitivity.** `hasGet('Debug')` is `false` when the

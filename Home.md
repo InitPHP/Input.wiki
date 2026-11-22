@@ -5,7 +5,7 @@ focused library for reading a single request value from the query string,
 the submitted form fields, or the JSON request body, with configurable
 **source priority** and optional **validation**, behind one tidy API.
 
-Built for **PHP 8.1+**.
+Built for **PHP 8.2+**.
 
 ```bash
 composer require initphp/input
@@ -77,11 +77,11 @@ becomes data; anything else is treated as empty.
 ## Package metadata
 
 - **License**: MIT
-- **Minimum PHP**: 8.1
+- **Minimum PHP**: 8.2
 - **Required extensions**: `ext-json`
 - **Runtime dependencies**:
-  [`initphp/parameterbag ^2.0`](https://github.com/InitPHP/ParameterBag),
-  [`initphp/validation ^2.0`](https://github.com/InitPHP/Validation)
+  [`initphp/parameterbag ^3.0`](https://github.com/InitPHP/ParameterBag),
+  [`initphp/validation ^3.0`](https://github.com/InitPHP/Validation)
 - **Packagist**: [`initphp/input`](https://packagist.org/packages/initphp/input)
 - **Source**: [github.com/InitPHP/Input](https://github.com/InitPHP/Input)
 - **Issues**: [github.com/InitPHP/Input/issues](https://github.com/InitPHP/Input/issues)
